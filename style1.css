@@ -1,0 +1,67 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+  background: #f9f9f9;
+}
+
+.responsive-design {
+  padding: 20px;
+}
+
+.devices {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 40px;
+}
+
+.device {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  width: 200px;
+  height:300px;
+  background: #e0e0e0;
+  border: 2px solid #333;
+  border-radius: 10px;
+  position: relative;
+  padding-bottom: 10px;
+  box-shadow: 0 6px 8px rgba(0,0,0,0.1);
+}
+
+.device p {
+  position: absolute;
+  bottom: -75px;
+  font-size: 18px;
+}
+
+/* Responsive Device Sizes (just for demo look) */
+.computer {
+  width: 200px;
+  height: 150px;
+  @media screen and (min-width: 1024px;)
+}
+
+
+.laptop {
+  width: 130px;
+  height: 110px;
+  @media screen and (max-width:1023px and min-width:768px;)
+ }
+
+.tablet {
+  width: 100px;
+  height: 100px;
+  @media screen and (max-width 767px and min-width:320px;)
+ }
+
+.phone {
+  width: 60px;
+  height: 90px;
+  @media screen: (max-width: 767px and min-width:320px;)
+    
+  }
